@@ -1,0 +1,24 @@
+name = "presencis_erdos_62_large_girth"
+version = "0.1.0"
+keywords = ["math", "lean4", "combinatorics"]
+defaultTargets = ["ChallengeErdos62LargeGirth", "SolutionErdos62LargeGirth"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "PresencisProofs"
+
+[[lean_lib]]
+name = "ChallengeErdos62LargeGirth"
+roots = ["ChallengeErdos62LargeGirth"]
+
+[[lean_lib]]
+name = "SolutionErdos62LargeGirth"
+roots = ["SolutionErdos62LargeGirth"]
