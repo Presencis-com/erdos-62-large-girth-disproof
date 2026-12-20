@@ -24,16 +24,24 @@ sources:
     location: "Contemp. Math. 65 (1987), 223-228; large-girth 4-chromatic subgraph variant"
     relationship: other
     note: >-
-      Original problem source tracked in google-deepmind/formal-conjectures
-      (FormalConjectures/ErdosProblems/62.lean).
+      Problem posed in Erdős (1987), tracked at erdosproblems.com/62, and tagged
+      `research open` in google-deepmind/formal-conjectures (commit `b9148b70e006`,
+      checked 2026-12-17). This submission supplies a self-contained, kernel-checked
+      Lean 4 disproof (https://presencis.dev/proofs/erdos-62/) via a tagged arc host
+      graph and finite thinning argument. Any first-proof priority claim is explicitly
+      withdrawn: we have not exhaustively surveyed the infinite-graph and set-theoretic
+      combinatorics literature (including shift-graph constructions, Komjath/Shelah/Erdos-Hajnal
+      work, or folklore) to determine whether an earlier counterexample exists in print,
+      so mathematical priority remains unknown.
     author_endorsement: "not-contacted"
-  - title: "An aleph-1-chromatic tagged arc graph omitting large-girth 4-chromatic subgraphs"
-    type: original-proof
-    relationship: other
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/b9148b70e006/FormalConjectures/ErdosProblems/62.lean"
+    relationship: "builds-on"
     note: >-
-      Original machine-checked Lean 4 proof produced at Presencis Ltd
-      (https://presencis.dev/proofs/erdos-62-large-girth/), using zero sorry, zero native_decide,
-      and strictly the three standard axioms [propext, Classical.choice, Quot.sound].
+      Reuses the open theorem statement `erdos_62.variants.large_girth` from Google
+      DeepMind's Formal Conjectures repository (commit `b9148b70e006`, PR #6597) verbatim
+      and supplies its kernel-checked Lean 4 disproof `erdos_62.variants.large_girth_false`.
 
 status:
   scope: >-
@@ -54,18 +62,19 @@ automation:
     - method: "agent"
       models: ["AI-assisted formalization"]
       tool_setup: >-
-        AI-assisted mathematical discovery and Lean 4 formalization directed, reviewed,
-        and verified by Scott Brown (Presencis Ltd) on leanprover/lean4:v4.36.0 with
-        Mathlib v4.36.0.
+        AI-assisted proof search and Lean 4 formalization directed and checked by
+        Scott Brown (Presencis Ltd) on leanprover/lean4:v4.36.0 with Mathlib v4.36.0.
   notes: >-
     AI models assisted with proof search and Lean 4 formalization under human direction
     by Scott Brown (Presencis Ltd), with full Lean 4 kernel and Comparator verification.
 
 review:
-  status: "ai-reviewed"
+  status: "self-assessed"
   reviewers: []
   notes: >-
-    No external human referee review yet; fully kernel-verified in Lean 4.36.0 against
-    standard axioms only with zero native_decide.
+    Self-assessed by the author (Scott Brown) via Lean 4.36.0 kernel verification
+    (zero sorry, zero native_decide, standard axioms [propext, Classical.choice, Quot.sound] only)
+    and Palomar Comparator verification against ChallengeErdos62LargeGirth.lean. No separate
+    external human referee review or distinct pre-submission AI editorial review was performed.
 
 acknowledgements: "Mathlib4 contributors, the Lean 4 team, and Google DeepMind Formal Conjectures."
