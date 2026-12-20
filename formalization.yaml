@@ -22,18 +22,27 @@ sources:
     id: "https://www.erdosproblems.com/62"
     type: paper
     location: "Contemp. Math. 65 (1987), 223-228; large-girth 4-chromatic subgraph variant"
+    relationship: background
+    note: >-
+      Problem posed in Erdős (1987) and cataloged by T. F. Bloom at erdosproblems.com/62
+      (page last edited 2026-01-23, accessed 2026-12-20 with 0 proof expositions, 0 comments,
+      and 0 proof claims), and tagged `@[category research open]` in
+      google-deepmind/formal-conjectures (`FormalConjectures/ErdosProblems/62.lean`, commit `b9148b70e006`).
+    author_endorsement: "not-contacted"
+  - title: "An aleph-1-chromatic tagged arc graph omitting large-girth 4-chromatic subgraphs"
+    id: "https://presencis.dev/proofs/erdos-62/"
+    type: original-proof
     relationship: other
     note: >-
-      Problem posed in Erdős (1987), tracked at erdosproblems.com/62, and tagged
-      `research open` in google-deepmind/formal-conjectures (commit `b9148b70e006`,
-      checked 2026-12-17). This submission supplies a self-contained, kernel-checked
-      Lean 4 disproof (https://presencis.dev/proofs/erdos-62/) via a tagged arc host
-      graph and finite thinning argument. Any first-proof priority claim is explicitly
-      withdrawn: we have not exhaustively surveyed the infinite-graph and set-theoretic
-      combinatorics literature (including shift-graph constructions, Komjath/Shelah/Erdos-Hajnal
-      work, or folklore) to determine whether an earlier counterexample exists in print,
-      so mathematical priority remains unknown.
-    author_endorsement: "not-contacted"
+      First-presentation evidence checked 2026-12-20: erdosproblems.com/62 (accessed 2026-12-20,
+      last edited 2026-01-23) records 0 proof expositions, 0 comments, and 0 proof claims for the
+      problem and its large-girth 4-chromatic variant; FormalConjectures/ErdosProblems/62.lean
+      (commit `b9148b70e006`) tags `erdos_62.variants.large_girth` as `@[category research open]`
+      with no linked proof; and web searches on 2026-12-20 found no prior published disproof.
+      Remaining priority uncertainty: we have not exhaustively searched the full print literature
+      of infinite-graph theory and set-theoretic combinatorics since 1987 (e.g., shift-graph or
+      uncountable-chromatic constructions in offline journals or folklore), so an unindexed earlier
+      counterexample cannot be completely ruled out.
 
 related_formalizations:
   - id: "https://github.com/google-deepmind/formal-conjectures/blob/b9148b70e006/FormalConjectures/ErdosProblems/62.lean"
